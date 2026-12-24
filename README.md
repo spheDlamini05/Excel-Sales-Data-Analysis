@@ -39,6 +39,21 @@ The dashboard includes:
 - Average Order Value
 - Sales performance breakdowns
 
+  ## Dashboard Preview
+
+The dashboard summarises the electronics retail sales data using key performance indicators:
+
+- Total Revenue: R10,258.79
+- Total Orders: 29
+- Valid Orders: 27
+- Units Sold: 48
+- Average Order Value: R379.96
+
+It also includes visualisations to help understand sales performance and customer purchasing patterns.
+
+![Excel Sales Dashboard](Screenshots/dashboard.png)
+
+
 ## Skills Demonstrated
 - Data Cleaning
 - Data Validation
